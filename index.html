@@ -5,13 +5,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101d35">
-  <meta name="description" content="أكاديمية ميس أروى أشرف شلبي لتعليم اللغة العربية والحساب وتأسيس الأطفال وتدريب المعلمين">
+  <meta name="description" content="أكاديمية ميس أروى أشرف شلبي للتعليم والتأسيس والتدريب">
+
   <title>أكاديمية ميس أروى أشرف شلبي</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 
@@ -20,28 +22,74 @@
 <header class="header">
   <div class="container nav">
 
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
     <a href="index.html" class="logo">
-      <span class="logo-icon">أ</span>
+      <img src="assets/images/logo.png" alt="شعار أكاديمية ميس أروى أشرف شلبي">
       <span>
-        <strong>أكاديمية أروى أشرف</strong>
+        <strong>أكاديمية ميس أروى أشرف شلبي</strong>
         <small>للتعليم والتأسيس والتدريب</small>
       </span>
     </a>
 
-    <nav class="nav-links">
-      <a href="#home">الرئيسية</a>
-      <a href="#about">عن الأكاديمية</a>
-      <a href="#stages">المراحل التعليمية</a>
-      <a href="#courses">الكورسات</a>
-      <a href="#contact">تواصل معنا</a>
-    </nav>
-
     <a href="student/login.html" class="login-btn">
+      <i class="fa-solid fa-graduation-cap"></i>
       دخول الطلاب
     </a>
 
   </div>
 </header>
+
+<div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+<aside class="sidebar" id="sidebar">
+
+  <div class="sidebar-heading">
+    <span>القائمة الرئيسية</span>
+    <button id="closeSidebar" aria-label="إغلاق القائمة">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+  </div>
+
+  <nav class="sidebar-links">
+    <a href="#home"><i class="fa-solid fa-house"></i> الرئيسية</a>
+    <a href="#about"><i class="fa-solid fa-user-graduate"></i> عن الأكاديمية</a>
+    <a href="#stages"><i class="fa-solid fa-book-open"></i> المراحل التعليمية</a>
+    <a href="#courses"><i class="fa-solid fa-play"></i> الكورسات والدروس</a>
+    <a href="#teachers"><i class="fa-solid fa-chalkboard-user"></i> تدريب المعلمين</a>
+    <a href="#contact"><i class="fa-solid fa-envelope"></i> تواصل معنا</a>
+  </nav>
+
+  <div class="sidebar-social">
+    <h3>تابعوا ميس أروى</h3>
+
+    <div class="social-icons">
+      <a href="https://www.facebook.com/profile.php?id=61550785940576" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+      <a href="https://www.tiktok.com/@arwashalapy148?_r=1&_t=ZS-9BsZZW9xTuO" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+
+      <a href="https://youtube.com/@missarwashalapy?si=o9ywEz_dyMTfj-yU" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+
+      <a href="https://wa.me/201557975746" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <a class="sidebar-phone" href="https://wa.me/201557975746">
+      <i class="fa-solid fa-phone"></i>
+      01557975746
+    </a>
+  </div>
+
+</aside>
 
 <main>
 
@@ -58,7 +106,7 @@
 
       <p>
         في أكاديمية ميس أروى أشرف شلبي، نؤمن أن التعليم
-        الحقيقي يبدأ بتأسيس قوي، ورعاية متميزة،
+        الحقيقي يبدأ بتأسيس قوي ورعاية متميزة،
         وطرق تعليم حديثة تناسب كل طالب.
       </p>
 
@@ -76,14 +124,10 @@
     <div class="hero-visual">
       <div class="hero-frame">
         <div class="hero-placeholder">
-          <span>أ</span>
-          <strong>أكاديمية أروى أشرف شلبي</strong>
+          <img src="assets/images/logo.png" alt="شعار الأكاديمية">
+          <strong>ميس أروى أشرف شلبي</strong>
           <small>العلم أساس المستقبل</small>
         </div>
-      </div>
-      <div class="floating-card">
-        <strong>تعليم باهتمام</strong>
-        <span>خطوة بخطوة نحو التفوق</span>
       </div>
     </div>
 
@@ -92,16 +136,15 @@
 
 <section class="about section" id="about">
   <div class="container">
+
     <div class="section-heading">
       <span>من نحن</span>
       <h2>رحلتك التعليمية تبدأ من هنا</h2>
-      <p>
-        نقدم تجربة تعليمية تهدف إلى بناء أساس علمي قوي
-        وتنمية مهارات الطلاب في بيئة تعليمية متميزة.
-      </p>
+      <p>نقدم تجربة تعليمية تهدف إلى بناء أساس علمي قوي وتنمية مهارات الطلاب.</p>
     </div>
 
     <div class="about-grid">
+
       <div class="about-card">
         <span>01</span>
         <h3>تأسيس قوي</h3>
@@ -119,12 +162,14 @@
         <h3>متابعة مستمرة</h3>
         <p>متابعة تطور الطالب ومستواه التعليمي.</p>
       </div>
+
     </div>
   </div>
 </section>
 
 <section class="stages section" id="stages">
   <div class="container">
+
     <div class="section-heading">
       <span>المراحل التعليمية</span>
       <h2>برامج تعليمية لكل مرحلة</h2>
@@ -137,28 +182,28 @@
         <div class="stage-icon">✏️</div>
         <h3>مرحلة KG</h3>
         <p>تأسيس الأطفال وتنمية مهارات القراءة والكتابة والحساب.</p>
-        <a href="courses.html">اكتشف المزيد ←</a>
+        <a href="#contact">اكتشف المزيد ←</a>
       </article>
 
       <article class="stage-card">
         <div class="stage-icon">📚</div>
         <h3>المرحلة الابتدائية</h3>
         <p>تعليم اللغة العربية والحساب وبناء المهارات الأساسية.</p>
-        <a href="courses.html">اكتشف المزيد ←</a>
+        <a href="#contact">اكتشف المزيد ←</a>
       </article>
 
       <article class="stage-card">
         <div class="stage-icon">🎓</div>
         <h3>المرحلة الإعدادية</h3>
         <p>دراسة اللغة العربية وتنمية مهارات الفهم والتفكير.</p>
-        <a href="courses.html">اكتشف المزيد ←</a>
+        <a href="#contact">اكتشف المزيد ←</a>
       </article>
 
-      <article class="stage-card">
+      <article class="stage-card" id="teachers">
         <div class="stage-icon">👩‍🏫</div>
         <h3>تدريب المعلمين</h3>
         <p>برامج تدريبية لتطوير المهارات والقدرات التعليمية.</p>
-        <a href="courses.html">اكتشف المزيد ←</a>
+        <a href="#contact">اكتشف المزيد ←</a>
       </article>
 
     </div>
@@ -176,16 +221,23 @@
 
 <section class="contact section" id="contact">
   <div class="container">
+
     <div class="section-heading">
       <span>تواصل معنا</span>
       <h2>يسعدنا انضمامكم إلينا</h2>
       <p>للاستفسار عن البرامج التعليمية ومواعيد الدراسة.</p>
     </div>
+
     <div class="contact-card">
       <h3>أكاديمية ميس أروى أشرف شلبي</h3>
-      <p>📍 إيتاي البارود – محافظة البحيرة</p>
-      <p>📖 تعليم اللغة العربية والحساب وتدريب المعلمين</p>
+      <p><i class="fa-solid fa-location-dot"></i> إيتاي البارود – محافظة البحيرة</p>
+      <p><i class="fa-solid fa-phone"></i> 01557975746</p>
+      <a href="https://wa.me/201557975746" class="primary-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+        تواصل عبر واتساب
+      </a>
     </div>
+
   </div>
 </section>
 
@@ -193,11 +245,32 @@
 
 <footer class="footer">
   <div class="container">
+
+    <img src="assets/images/logo.png" alt="شعار الأكاديمية" class="footer-logo">
+
     <h3>أكاديمية ميس أروى أشرف شلبي</h3>
     <p>العلم أساس المستقبل والتميز يبدأ بالتأسيس الصحيح.</p>
-    <p class="copyright">
-      جميع الحقوق محفوظة © 2026
-    </p>
+
+    <div class="footer-social">
+      <a href="https://www.facebook.com/profile.php?id=61550785940576" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+
+      <a href="https://www.tiktok.com/@arwashalapy148?_r=1&_t=ZS-9BsZZW9xTuO" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+        <i class="fa-brands fa-tiktok"></i>
+      </a>
+
+      <a href="https://youtube.com/@missarwashalapy?si=o9ywEz_dyMTfj-yU" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+        <i class="fa-brands fa-youtube"></i>
+      </a>
+
+      <a href="https://wa.me/201557975746" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+
+    <p class="copyright">جميع الحقوق محفوظة © 2026</p>
+
   </div>
 </footer>
 
